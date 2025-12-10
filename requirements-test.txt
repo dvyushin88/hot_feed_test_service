@@ -1,0 +1,8 @@
+pytest==7.4.0
+pytest-django==4.5.2
+pytest-cov==4.1.0
+pytest-mock==3.11.1
+celery==4.4.7
+pytest-celery==0.0.0
+fakeredis==2.21.1
+django-redis==4.11.0
